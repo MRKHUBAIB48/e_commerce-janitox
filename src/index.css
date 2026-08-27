@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #C46A55;
+  --color-dark: #2D221E;
+  --color-accent-peach: #D57E6F;
+  --color-accent-sand: #EFE8E4;
+  
+  --color-background: #FAF2EE;
+  --color-card-bg: #FAF6F4;
+  --color-border: #E5DDD9;
+  --color-text-primary: #2D221E;
+  --color-text-secondary: #7A6F6A;
+  
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  --font-mono: monospace;
+}
+
+@layer base {
+  body {
+    background-color: #FAF2EE;
+    color: #2D221E;
+    font-family: 'Inter', sans-serif;
+    scrollbar-color: #E5DDD9 #FAF2EE;
+    scrollbar-width: thin;
+  }
+
+  /* Custom Scrollbar for Webkit */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #FAF2EE;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #E5DDD9;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #C46A55;
+  }
+}
+
+/* Cosmetics specific styles */
+.cosmetics-shadow {
+  box-shadow: 0 10px 40px rgba(45, 34, 30, 0.03);
+}
+
+.cosmetics-card-glow {
+  transition: all 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.cosmetics-card-glow:hover {
+  transform: translateY(-4px);
+  border-color: #C46A55;
+}
+
+/* Reset default margins for root */
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  border-inline: none;
+  min-height: 100vh;
+  display: block;
+}
